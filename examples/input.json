@@ -1,0 +1,21 @@
+[
+  {
+    "TransactionAmount": 23.5,
+    "TransactionTime": 14,
+    "IsForeign": 0,
+    "IsHighRiskCountry": 0
+  },
+  {
+    "TransactionAmount": 1200.0,
+    "TransactionTime": 2,
+    "IsForeign": 1,
+    "IsHighRiskCountry": 1
+  },
+  {
+    "TransactionAmount": 7.2,
+    "TransactionTime": 20,
+    "IsForeign": 0,
+    "IsHighRiskCountry": 0
+  }
+]
+
